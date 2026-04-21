@@ -1,0 +1,181 @@
+/* ===== FONDO GENERAL ===== */
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: #F3F4F4;
+}
+
+/* ===== CONTENEDOR ===== */
+.container {
+max-width: 850px;
+margin: 40px auto;
+background: #F3F4F4;
+padding: 25px;
+border-radius: 14px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== TÍTULO ===== */
+h2 {
+text-align: center;
+margin-bottom: 25px;
+color: #2C2C2C;
+font-weight: 600;
+letter-spacing: 0.5px;
+}
+
+/* ===== FORMULARIO ===== */
+.formulario {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr auto auto;
+gap: 12px;
+margin-bottom: 25px;
+}
+
+/* ===== INPUTS ===== */
+input {
+padding: 11px;
+border-radius: 10px;
+border: 1px solid #ddd;
+background: white;
+font-size: 14px;
+transition: all 0.2s ease;
+}
+
+input::placeholder {
+color: #999;
+}
+
+input:focus {
+outline: none;
+border-color: #853953;
+box-shadow: 0 0 6px rgba(133,57,83,0.3);
+}
+
+/* ===== BOTONES ===== */
+button {
+border: none;
+padding: 10px 14px;
+border-radius: 10px;
+cursor: pointer;
+color: white;
+font-size: 14px;
+font-weight: 500;
+transition: all 0.2s ease;
+}
+
+/* ===== BOTÓN PRINCIPAL ===== */
+button:not(.cancelar):not(.icon-btn) {
+background: #853953;
+}
+
+button:not(.cancelar):not(.icon-btn):hover {
+background: #612D53;
+transform: translateY(-1px);
+}
+
+/* ===== BOTÓN DESHABILITADO ===== */
+button:disabled {
+background: #ccc;
+cursor: not-allowed;
+}
+
+/* ===== BOTÓN CANCELAR ===== */
+.cancelar {
+background: #2C2C2C;
+}
+
+.cancelar:hover {
+opacity: 0.85;
+}
+
+/* ===== TABLA ===== */
+table {
+width: 100%;
+border-collapse: collapse;
+border-radius: 12px;
+overflow: hidden;
+background: white;
+}
+
+/* ===== ENCABEZADO ===== */
+thead {
+background: #853953;
+color: white;
+}
+
+th {
+padding: 13px;
+font-weight: 500;
+}
+
+/* ===== CELDAS ===== */
+td {
+padding: 12px;
+text-align: center;
+color: #2C2C2C;
+font-size: 14px;
+}
+
+/* ===== FILAS ===== */
+tbody tr {
+border-bottom: 1px solid #eee;
+transition: 0.2s;
+}
+
+tbody tr:hover {
+background: #f8f1f4;
+}
+
+/* ===== FILA EN EDICIÓN ===== */
+.editando {
+background: #f3dce4 !important;
+}
+
+/* ===== ACCIONES ===== */
+.acciones {
+display: flex;
+justify-content: center;
+gap: 10px;
+}
+
+/* ===== BOTONES ICONO ===== */
+.icon-btn {
+width: 38px;
+height: 38px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+background: #853953;
+cursor: pointer;
+transition: all 0.2s ease;
+padding: 0;
+}
+
+.icon-btn:hover {
+transform: scale(1.1);
+background: #612D53;
+}
+
+/* ===== ICONOS ===== */
+.material-icons {
+font-size: 18px;
+}
+
+/* ===== COLORES ESPECÍFICOS ===== */
+.editar {
+background: #612D53;
+}
+
+.eliminar {
+background: #2C2C2C;
+}
+
+/* ===== MENSAJE VACÍO ===== */
+.vacio {
+text-align: center;
+color: #777;
+margin-top: 15px;
+font-size: 14px;
+}

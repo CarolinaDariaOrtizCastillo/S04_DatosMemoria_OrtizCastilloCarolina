@@ -1,0 +1,46 @@
+<div class="container">
+  <h2>Gestión de Lugares Turísticos</h2>
+  <div class="formulario">
+
+    <input [(ngModel)]="nombre" placeholder="Nombre">
+    <input [(ngModel)]="ciudad" placeholder="Ciudad">
+    <input type="number" [(ngModel)]="calificacion" placeholder="Calificación (1 - 5)" min="1" max="5">
+
+    <button (click)="guardar()"> {{ editando ? 'Guardar cambios' : 'Agregar Lugar Turístico' }}</button>
+    <button *ngIf="editando" class="cancelar" (click)="limpiar()">Cancelar</button>
+  </div>
+
+  <table *ngIf="lugar.length">
+
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Ciudad</th>
+        <th>Calificación</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let e of lugar" [class.editando]="e.id == idEditando">
+
+        <td>{{ e.nombre }}</td>
+        <td>{{ e.ciudad }}</td>
+        <td>{{ e.calificacion }}</td>
+
+        <td class="acciones">
+          <button class="icon-btn editar" (click)="editar(e)">
+            <span class="material-icons">edit</span>
+          </button>
+
+          <button class="icon-btn eliminar" (click)="eliminar(e.id)">
+            <span class="material-icons">delete</span>
+          </button>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+  <p *ngIf="!lugar.length">No hay lugares turísticos registrados.</p>
+
+</div>
